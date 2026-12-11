@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Felicidades Lizeth! 🌸✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600;1,800&family=Poppins:wght@300;400;600;700&family=Great+Vibes&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Poppins',sans-serif; color:#4a2545; overflow:hidden; height:100vh;
+    background:linear-gradient(160deg,#fff0f6 0%, #ffe4f1 25%, #e8dcff 55%, #d4f0ff 80%, #fff7e0 100%);
+    background-size:300% 300%; animation:fondo 12s ease infinite;
+  }
+  @keyframes fondo{0%,100%{background-position:0% 0%}50%{background-position:100% 100%}}
+  .burbuja{position:fixed;bottom:-40px;border-radius:50%;background:radial-gradient(circle, rgba(255,255,255,.9), rgba(255,182,217,.4));border:1px solid rgba(255,255,255,.8);box-shadow:0 0 15px rgba(255,255,255,.8);pointer-events:none;z-index:1;animation:subir linear forwards}
+  .mariposa{position:fixed;bottom:-40px;z-index:2;pointer-events:none;animation:subir2 linear forwards}
+  @keyframes subir{to{transform:translateY(-110vh);opacity:0}}
+  @keyframes subir2{to{transform:translateY(-110vh) translateX(60px) rotate(360deg);opacity:0}}
+  #inicio{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer;background:linear-gradient(180deg, rgba(255,255,255,.65), rgba(255,228,241,.85))}
+  /* AHORA ES BIRRETE, YA NO CORONA */
+  #inicio .birrete{font-size:105px;animation:flotar 2.2s infinite;filter:drop-shadow(0 0 22px #ffd700) drop-shadow(0 0 35px #a855f7)}
+  @keyframes flotar{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+  #inicio h1{font-family:'Great Vibes',cursive;font-size:72px;color:#c9186a;line-height:1;text-shadow:0 0 20px #fff, 0 3px 0 #fff}
+  #inicio h2{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:6px;font-size:16px;color:#7b2ff7;margin-top:6px;background:#fff;padding:8px 20px;border-radius:999px;box-shadow:0 8px 25px rgba(123,47,247,.25)}
+  #inicio p{margin-top:14px;color:#6a2c5a;font-size:15px;line-height:1.5}
+  #inicio small{margin-top:18px;background:#c9186a;color:#fff;padding:11px 22px;border-radius:999px;font-weight:600;box-shadow:0 10px 25px rgba(201,24,106,.4);animation:pulso 1.5s infinite}
+  @keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  #contenido{position:fixed;inset:0;z-index:10;display:none;overflow-y:auto;padding:18px 14px 90px}
+  .tarjeta{max-width:460px;margin:0 auto;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);border-radius:32px;padding:22px 20px 26px;text-align:center;border:2px solid #fff;box-shadow:0 20px 50px rgba(201,24,106,.22), 0 0 0 4px rgba(255,215,0,.25);position:relative;overflow:hidden}
+  .tarjeta::before{content:"🌸";position:absolute;top:8px;left:12px;font-size:24px;opacity:.7}
+  .tarjeta::after{content:"✨";position:absolute;top:8px;right:12px;font-size:22px}
+  .badge{display:inline-block;background:linear-gradient(90deg,#ff5ea8,#a855f7);color:#fff;font-size:11px;letter-spacing:3px;font-weight:700;padding:7px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(255,94,168,.4)}
+  .tarjeta h1{font-family:'Great Vibes',cursive;font-size:68px;color:#c9186a;line-height:1;margin-top:10px;text-shadow:2px 2px 0 #ffe4f1}
+  .tarjeta h2{font-size:15px;letter-spacing:4px;color:#7b2ff7;font-weight:700;margin-top:-2px}
+  .tarjeta h3{font-family:'Dancing Script',cursive;font-size:27px;color:#ff6b9d;margin-top:6px}
+  .marco-foto{width:220px;height:220px;margin:16px auto 8px;position:relative;border-radius:50%;padding:7px;background:conic-gradient(#ff5ea8,#ffd700,#a855f7,#00c2ff,#ff5ea8,#ffd700);animation:girar 6s linear infinite;box-shadow:0 0 35px rgba(255,94,168,.6)}
+  @keyframes girar{to{transform:rotate(360deg)}}
+  .marco-foto img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid #fff;animation:girar2 6s linear infinite}
+  @keyframes girar2{to{transform:rotate(-360deg)}}
+  .corazon-foto{position:absolute;bottom:6px;right:10px;background:#fff;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 5px 15px rgba(0,0,0,.2);z-index:2;animation:pulso 1.2s infinite}
+  .mensaje{margin-top:14px;background:linear-gradient(180deg,#fff0f6,#f3e8ff);border:1px dashed #ff8ab0;border-radius:20px;padding:16px 14px}
+  .mensaje p{font-family:'Playfair Display',serif;font-style:italic;font-size:16.5px;line-height:1.65;color:#5b2548}
+  .mensaje small{display:block;margin-top:10px;font-family:'Poppins',sans-serif;font-weight:700;color:#a855f7;font-size:12px;letter-spacing:1px}
+  .botones{display:flex;gap:10px;margin-top:16px}
+  .botones button{flex:1;border:none;padding:13px;border-radius:999px;font-weight:700;cursor:pointer;font-size:14px;transition:.2s}
+  .btn-rosa{background:linear-gradient(90deg,#ff5ea8,#ff2d78);color:#fff;box-shadow:0 8px 20px rgba(255,45,120,.35)}
+  .btn-lila{background:#fff;border:2px solid #a855f7;color:#7b2ff7}
+  .botones button:active{transform:scale(.96)}
+  .logros{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .logro{background:#fff;border-radius:18px;padding:12px 8px;box-shadow:0 6px 16px rgba(0,0,0,.06);border:1px solid #ffe4f1}
+  .logro span{font-size:24px}
+  .logro b{display:block;font-size:12px;color:#c9186a;margin-top:4px}
+  .logro small{font-size:11px;color:#777}
+  .firma{margin-top:18px;font-family:'Great Vibes',cursive;font-size:32px;color:#7b2ff7}
+  .firma small{display:block;font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:2px;color:#999}
+  #btn-musica{position:fixed;right:16px;bottom:16px;z-index:40;background:linear-gradient(135deg,#ff5ea8,#a855f7);border:2px solid #fff;color:#fff;width:54px;height:54px;border-radius:50%;cursor:pointer;font-size:22px;box-shadow:0 10px 25px rgba(168,85,247,.5);animation:pulso 1.8s infinite}
+  #contador{position:fixed;left:16px;bottom:16px;z-index:40;background:#fff;border-radius:999px;padding:9px 14px;font-size:12px;font-weight:700;color:#c9186a;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+</style>
+</head>
+<body>
+
+<!-- INICIO CON BIRRETE -->
+<div id="inicio" onclick="empezar()">
+  <div class="birrete">🎓</div>
+  <h1>Lizeth</h1>
+  <h2>✦ PROMOCIÓN 2026 ✦</h2>
+  <p>Hoy es tu día, hoy brillas tú.<br>Hay una sorpresa preparada solo para ti.</p>
+  <small>✨ Toca el birrete para abrir ✨</small>
+  <p style="font-size:12px;opacity:.6;margin-top:12px">🌸 Con todo mi cariño 🌸</p>
+</div>
+
+<div id="contenido">
+  <div class="tarjeta">
+    <span class="badge">🎓 ¡FELICIDADES PROMOCIONADA! 🎓</span>
+    <h1>Lizeth</h1>
+    <h2>PROMOCIÓN • EGRESADA</h2>
+    <h3>✨ Hoy se cumple un sueño ✨</h3>
+    <div class="marco-foto">
+      <img src="imagen1.jpg" alt="Lizeth" onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&q=80'">
+      <div class="corazon-foto">💖</div>
+    </div>
+    <p style="font-size:12px;color:#999;margin-top:4px">La estrella de hoy ⭐</p>
+    <div class="mensaje">
+      <p id="texto-mensaje">Lizeth, mírate... ¡Lo lograste! Después de tanto esfuerzo, tantas tareas, risas, nervios y sueños, hoy eres oficialmente promocionada. Estoy tan orgulloso/a de ti que no me caben las palabras.</p>
+      <small id="contador-mensaje">Mensaje 1 de 5 • Toca "Otro mensaje" 💌</small>
+    </div>
+    <div class="botones">
+      <button class="btn-rosa" onclick="siguienteMensaje()">Otro mensaje 💌</button>
+      <button class="btn-lila" onclick="lanzarConfeti()">¡Celebrar! 🎉</button>
+    </div>
+    <div class="logros">
+      <div class="logro"><span>📚</span><b>Esfuerzo</b><small>100% entregado</small></div>
+      <div class="logro"><span>🌟</span><b>Talento</b><small>Brilla sin parar</small></div>
+      <div class="logro"><span>💪</span><b>Valentía</b><small>Nunca se rindió</small></div>
+      <div class="logro"><span>💖</span><b>Corazón</b><small>El más bonito</small></div>
+    </div>
+    <div class="firma">Con todo mi cariño,<br>para ti Lizeth</div>
+    <small>✨ Que este sea solo el inicio de todo lo hermoso que viene ✨</small>
+  </div>
+</div>
+
+<div id="contador">🎓 Lizeth • Promoción</div>
+<button id="btn-musica" onclick="toggleMusica()">🎵</button>
+<audio id="musica" loop preload="auto" src="musica1.mp3"></audio>
+
+<script>
+let indice=0;
+const mensajes=[
+  "Lizeth, mírate... ¡Lo lograste! Después de tanto esfuerzo, tantas tareas, risas, nervios y sueños, hoy eres oficialmente promocionada. Estoy tan orgulloso/a de ti que no me caben las palabras.",
+  "Nunca dudé de ti, Lizeth. Sabía que este día llegaría. Hoy no solo terminas una etapa, hoy empiezas a volar hacia todo lo grande que te espera.",
+  "Esta promoción lleva tu nombre, tu esfuerzo y tu sonrisa. Cada desvelada valió la pena. ¡Te lo mereces todo, preciosa!",
+  "Lizeth, que nunca se te olvide lo capaz que eres. Si pudiste con esto, puedes con todo lo que te propongas. El mundo es tuyo, ve por él.",
+  "Felicidades, mi promocionada favorita. Que la vida te regale éxitos, amores bonitos y sueños cumplidos. Hoy celebramos a la mejor: ¡TÚ!"
+];
+function siguienteMensaje(){
+  indice=(indice+1)%mensajes.length;
+  document.getElementById('texto-mensaje').textContent=mensajes[indice];
+  document.getElementById('contador-mensaje').textContent=`Mensaje ${indice+1} de 5 • Toca "Otro mensaje" 💌`;
+  lanzarConfeti();
+}
+function empezar(){
+  document.getElementById('inicio').style.display='none';
+  document.getElementById('contenido').style.display='block';
+  let a=document.getElementById('musica'); a.volume=0.8; a.play().catch(()=>{});
+  lanzarConfeti(); lanzarBurbujas(); lanzarMariposas();
+}
+function lanzarConfeti(){
+  for(let i=0;i<40;i++){
+    let el=document.createElement('div'); el.className='burbuja';
+    let colores=['#ff5ea8','#ffd700','#a855f7','#00c2ff','#ff8ab0'];
+    el.style.background=colores[Math.floor(Math.random()*colores.length)];
+    el.style.width=(8+Math.random()*14)+'px'; el.style.height=el.style.width;
+    el.style.left=(Math.random()*95)+'vw';
+    el.style.animationDuration=(3+Math.random()*3)+'s';
+    el.style.borderRadius=Math.random()>.5?'50%':'4px';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),6000);
+  }
+}
+function lanzarBurbujas(){
+  setInterval(()=>{
+    let el=document.createElement('div'); el.className='burbuja';
+    let s=10+Math.random()*28; el.style.width=s+'px'; el.style.height=s+'px';
+    el.style.left=(Math.random()*95)+'vw'; el.style.animationDuration=(7+Math.random()*5)+'s';
+    document.body.appendChild(el); setTimeout(()=>el.remove(),12000);
+  },900);
+}
+function lanzarMariposas(){
+  setInterval(()=>{
+    let el=document.createElement('div'); el.className='mariposa';
+    el.textContent=['🦋','🌸','✨','💖'][Math.floor(Math.random()*4)];
+    el.style.left=(Math.random()*90)+'vw'; el.style.fontSize=(16+Math.random()*16)+'px';
+    el.style.animationDuration=(7+Math.random()*5)+'s';
+    document.body.appendChild(el); setTimeout(()=>el.remove(),12000);
+  },1200);
+}
+let sonando=true;
+function toggleMusica(){
+  let a=document.getElementById('musica');
+  if(sonando){a.pause();document.getElementById('btn-musica').textContent='▶️'}else{a.play();document.getElementById('btn-musica').textContent='🎵'}
+  sonando=!sonando;
+}
+</script>
+</body>
+</html>
